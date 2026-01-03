@@ -1,0 +1,10 @@
+[package]
+name = "audio-visualizer-3d"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cpal = "0.17.0"
+rustfft = "6"
+bevy = "0.18.0-rc.2"
+crossbeam-channel = "0.5"
