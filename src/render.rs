@@ -12,7 +12,7 @@ pub struct FeaturePoint {
 
 pub fn point_normalize(centroid: f32, roughness: f32, flux: f32, sample_rate: f32) -> FeaturePoint {
     FeaturePoint {
-        x: centroid / (sample_rate / 2.0),  // 0.0 ~ 1.0        (default: 2.0
+        x: centroid / (sample_rate / 4.0),  // 3.0 ~ 6.0        (default: 4.0
         y: roughness * 20.0,                // roughness 증폭     (default: 10.0
         z: flux / 50.0,                     // flux 정규화     (default: 50.0
     }
@@ -46,7 +46,7 @@ pub fn setup_scene(
     // ===== Camera =====
     commands.spawn((
         Camera3d::default(),
-        Transform::from_xyz(4.0, 4.0, 8.0)
+        Transform::from_xyz(6.0, 6.0, 10.0)
             .looking_at(Vec3::new(4.0, 2.0, 0.0), Vec3::Y),
     ));
 
